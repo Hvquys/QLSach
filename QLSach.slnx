@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="QlLSachApp/qllsachapp.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="QLSachAPI/QLSachAPI.csproj" />
+</Solution>
